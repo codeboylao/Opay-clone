@@ -29,18 +29,14 @@ const Card = () => {
     },
   ];
   return (
-    <div className=" grid grid-cols-1 lg:grid-cols-2 gap-10 lg:ml-40 lg:mr-30 lg:mt-30">
+    <div className=" grid grid-cols-1 md:grid-cols-2 gap-5 md:mx-20 lg:mx-30  md:mt-30">
       {cardData.map((card, index) => (
-        <div key={index} className=" ">
-          <img
-            className="w-full h-auto lg:w-130"
-            src={card.image}
-            alt={card.title}
-          />
-          <h1 className="text-[#210f60] px-10 py-5 font-bold text-4xl lg:pl-0">
+        <div key={index}>
+          <img className="w-full" src={card.image} alt={card.title} />
+          <h1 className="text-[#210f60] px-10 py-5 font-bold lg:font-extrabold text-[5vw] md:text-[2vw] lg:text-[1.5vw] md:pl-0">
             {card.title}
           </h1>
-          <p className="text-[#575757] px-10 font-semibold text-2xl lg:text-xl lg:pl-0 whitespace-pre-line">
+          <p className="text-[#575757] px-10   md:text-xl md:pl-0 whitespace-pre-line text-[3vw] md:text-[1vw] lg:text-[1.3vw] font-medium md:font-bold  lg:font-medium ">
             {card.description}
           </p>
         </div>

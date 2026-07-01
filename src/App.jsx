@@ -1,23 +1,28 @@
 import "./App.css";
 import Navbar from "./component/Navbar";
-import Hero from "./component/Hero";
-import Card from "./component/Card";
-import BrandPartner from "./component/BrandPartner";
-import Reviews from "./component/Reviews";
-import CallToAction from "./component/CallToAction";
 import Footer from "./component/Footer";
+import Home from "./pages/Home";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Payments from "./pages/Payments";
+import Solutions from "./pages/Solutions";
+import AboutUs from "./pages/AboutUs";
 
 function App() {
   return (
-    <div className="h-full w-full ">
-      <Navbar />
-      <Hero />
-      <Card />
-      <BrandPartner />
-      <Reviews />
-      <CallToAction />
-      <Footer />
-    </div>
+    <BrowserRouter>
+      <div className="h-full w-full ">
+        <Navbar />
+        <main className="my-25 md:my-0 lg:mt-0">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/Payments" element={<Payments />} />
+            <Route path="/Solutions" element={<Solutions />} />
+            <Route path="/aboutus" element={<AboutUs/>} />
+          </Routes>
+        </main>
+        <Footer />
+      </div>
+    </BrowserRouter>
   );
 }
 
