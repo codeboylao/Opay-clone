@@ -33,7 +33,19 @@ src/
 
 ## 📸 Screenshots
 
-![Homepage](./src/assets/fullScreen.png)
+![Homepage](./src/assets/homePage.png)
+![Paymentpage](./src/assets/paymentsPage.png)
+![Solutionpage](./src/assets/solutionPage.png)
+![Aboutuspage](./src/assets/aboutusPage.png)
+
+
+
+
+![Homespage](./src/assets/home.png)
+![Paymentpage](./src/assets/payments.png)
+![Solutionpage](./src/assets/solutions.png)
+![Aboutuspage](./src/assets/aboutus.png)
+
 
 
 ![Homepage](./src/assets/mobileScreen.png)
@@ -84,7 +96,7 @@ This project helped me practice:
 ## Future Improvements
 
 - Add animations
-- Integrate backend APIs
+-  multi-pages 
 - Authentication system
 - Dark mode
 - Payment functionality

@@ -43,7 +43,7 @@ const AboutUs = () => {
         </h1>
       </div>
 
-      <div className=" w-[90%] mx-auto -mt-50 md:-mt-100 bg-white gap-10 md:gap-5 font-medium   flex flex-col-reverse  md:flex-row md:p-10  ">
+      <div className=" w-[90%] mx-auto -mt-50 md:-mt-75 lg:-mt-80 bg-white gap-10 md:gap-5 font-medium   flex flex-col-reverse  md:flex-row md:p-10  ">
         <div className="flex md:pt-20  pt-5 text-[3vw] md:text-[1.5vw] text-[#210F60] font-sans md:font-medium">
           OPay Digital Services Limited is a leading payment and financial
           <br className="hidden md:flex" /> service platform. Our mission is to
